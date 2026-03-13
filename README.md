@@ -17,7 +17,6 @@
   <a href="https://leetcode.com/u/aia_cubed/" onclick="window.open(this.href,'_blank');return false;">
     <img src="https://img.shields.io/badge/Leetcode-333333?style=for-the-badge&logo=leetcode&logoColor=yellow" alt="LeetCode Badge"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=LeyliG&label=Profile%20views&color=red&style=for-the-badge" alt="LeyliG"/> 
   </p>
 </div>
 
@@ -30,19 +29,6 @@ Hi there! My name is Leyli (Aya) Garryyeva. I am a PhD candidate in Computer Sci
 - 📈 My previous projects include using ML in healthcare diagnostics, deep transfer learning for image segmentation, evaluation of bugs in Software Defined Vehicles, and deep learning for autonomous driving tasks.
 - :woman_cook: 🥾 🌳 🌊 📖 In my free time, I like baking, hiking and exploring, and reading historical fiction. 
 
----
-:woman_student:  :woman_technologist: My academic and professional journey 
----
-
-```mermaid  
-  flowchart RL
-      A[BS in Math] --> B[MSc in CS ];
-      B --> C[PhD in CS];
-      B --> D{Data Scientist at Seabourn};
-      D --> E{SWE at Miscrosoft};
-      E --> F{Data Scientist at HAL};
-      F --> C;
-```
 ---
 
 
